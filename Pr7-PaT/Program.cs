@@ -15,7 +15,11 @@ class ArrayExample
         }
         Console.ReadKey();
     }
-
+    /// <summary>
+    /// Вывод строки с получаемой частью имени и кол-ва символов
+    /// </summary>
+    /// <param name="name"> Получаемое имя для вывода </param>
+    /// <param name="msg"> Получаемое кол-во символов имя для вывода </param>
     static void SendMessage(string name, int msg)
     {
         Console.WriteLine("Hello, " + name + "! Count to " + msg);
